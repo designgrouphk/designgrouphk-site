@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>시공 사례 | 디자인그룹HK</title>
-<meta name="description" content="디자인그룹HK가 완성한 주거, 상가, 병원, 사무실, 건물, 인테리어필름 시공 사례를 공간 종류별로 보세요.">
-<meta property="og:title" content="시공 사례 | 디자인그룹HK">
-<meta property="og:description" content="주거, 상가, 병원, 사무실, 건물, 인테리어필름 시공 사례">
+<title>{{works.seoTitle}}</title>
+<meta name="description" content="{{attr:works.seoDesc}}">
+<meta property="og:title" content="{{attr:works.ogTitle}}">
+<meta property="og:description" content="{{attr:works.ogDesc}}">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,34 +15,35 @@
 </head>
 <body>
 <header class="site-header"><div class="wrap">
-<a class="logo" href="/index.html"><span class="logo-mark">HK</span><span class="logo-name"><b>디자인그룹HK</b><small>DESIGN GROUP HK · SINCE 2017</small></span></a>
+<a class="logo" href="/index.html">{{logo}}<span class="logo-name"><b>{{common.brand}}</b><small>{{common.brandSub}}</small></span></a>
 <nav class="nav" aria-label="주요 메뉴"><a href="/service.html">시공 분야</a><a href="/process.html">진행 과정</a><a href="/works.html" aria-current="page">시공 사례</a><a href="/area.html">활동 지역</a></nav>
-<a class="btn btn-sm" href="tel:01092959356">010-9295-9356</a>
+<a class="btn btn-sm" href="tel:{{tel:common.phone}}">{{common.phone}}</a>
 </div></header>
 <main>
 <section class="dark"><div class="wrap" style="padding-top:72px;padding-bottom:72px;display:flex;flex-direction:column;gap:16px">
 <span class="eyebrow">PORTFOLIO</span>
-<h1 class="h1-sub">시공 사례 전체 보기</h1>
-<p class="lead">2017년부터 디자인그룹HK가 완성한 공간들입니다. 공간 종류별로 골라 보실 수 있어요.</p>
+<h1 class="h1-sub">{{works.heroTitle}}</h1>
+<p class="lead">{{works.heroLead}}</p>
 </div></section>
 <section class="wrap stack-lg" style="padding-top:48px;padding-bottom:96px">
 <div class="head-row" style="align-items:center">
 <div id="pills" class="pills" role="group" aria-label="공간 종류 필터"></div>
 <span id="count" class="status"></span>
 </div>
+<p class="cost-hint">{{cases.costHint}}</p>
 <div id="grid" class="grid" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))"></div>
 <p id="status" class="status">시공 사례를 불러오는 중…</p>
 <div class="cta">
-<div><h2>비슷한 공간을 계획 중이신가요?</h2><p>현장 사진과 평수, 지역을 알려주시면 상담해 드립니다.</p></div>
-<a class="btn" href="tel:01092959356">010-9295-9356 상담 전화</a>
+<div><h2>{{works.ctaTitle}}</h2><p>{{works.ctaDesc}}</p></div>
+<a class="btn" href="tel:{{tel:common.phone}}">{{common.phone}} 상담 전화</a>
 </div>
 </section>
 </main>
 <footer class="site-footer"><div class="wrap">
-<div><b>디자인그룹HK</b><br>대표 박채연 (실내건축기능사) · 사업자등록번호 105-33-63517<br>인천광역시 부평구 안남로64번길 31, 1층 101호</div>
-<div>휴대폰 <a href="tel:01092959356">010-9295-9356</a><br>사무실 <a href="tel:0322309356">032-230-9356</a> · 팩스 0504-374-9356<br>이메일 <a href="mailto:pcy9136@gmail.com">pcy9136@gmail.com</a><br>상담 평일·토요일 09:00~21:00</div>
+<div><b>{{common.brand}}</b><br>{{common.ceo}} · 사업자등록번호 {{common.bizno}}<br>{{common.address}}</div>
+<div>휴대폰 <a href="tel:{{tel:common.phone}}">{{common.phone}}</a><br>사무실 <a href="tel:{{tel:common.office}}">{{common.office}}</a> · 팩스 {{common.fax}}<br>이메일 <a href="mailto:{{attr:common.email}}">{{common.email}}</a><br>상담 {{common.hours}}</div>
 </div></footer>
-<nav class="mbar" aria-label="빠른 연락"><a class="btn" href="tel:01092959356">전화 상담</a><a class="btn btn-dark" href="sms:01092959356">문자 문의</a></nav>
+<nav class="mbar" aria-label="빠른 연락"><a class="btn" href="tel:{{tel:common.phone}}">전화 상담</a><a class="btn btn-dark" href="sms:{{tel:common.phone}}">문자 문의</a></nav>
 <script type="module" src="/js/works.js"></script>
 </body>
 </html>

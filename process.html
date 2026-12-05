@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>진행 과정 | 디자인그룹HK</title>
-<meta name="description" content="상담 문의부터 현장 실측, 3D 도면과 견적, 계약과 시공, 완공까지. 디자인그룹HK 인테리어 진행 과정을 안내합니다.">
-<meta property="og:title" content="진행 과정 | 디자인그룹HK">
-<meta property="og:description" content="상담 → 실측 → 디자인·견적 → 시공 → 완공">
+<title>{{process.seoTitle}}</title>
+<meta name="description" content="{{attr:process.seoDesc}}">
+<meta property="og:title" content="{{attr:process.ogTitle}}">
+<meta property="og:description" content="{{attr:process.ogDesc}}">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,29 +25,29 @@
 </head>
 <body>
 <header class="site-header"><div class="wrap">
-<a class="logo" href="/index.html"><span class="logo-mark">HK</span><span class="logo-name"><b>디자인그룹HK</b><small>DESIGN GROUP HK · SINCE 2017</small></span></a>
+<a class="logo" href="/index.html">{{logo}}<span class="logo-name"><b>{{common.brand}}</b><small>{{common.brandSub}}</small></span></a>
 <nav class="nav" aria-label="주요 메뉴"><a href="/service.html">시공 분야</a><a href="/process.html" aria-current="page">진행 과정</a><a href="/works.html">시공 사례</a><a href="/area.html">활동 지역</a></nav>
-<a class="btn btn-sm" href="tel:01092959356">010-9295-9356</a>
+<a class="btn btn-sm" href="tel:{{tel:common.phone}}">{{common.phone}}</a>
 </div></header>
 <main>
 <section class="dark"><div class="wrap" style="padding-top:72px;padding-bottom:72px;display:flex;flex-direction:column;gap:16px">
 <span class="eyebrow">PROCESS</span>
 <h1 class="h1-sub">진행 과정</h1>
-<p class="lead">처음 문의부터 완공까지, 단계마다 무엇을 하는지 미리 알려드립니다.</p>
+<p class="lead">{{process.heroLead}}</p>
 </div></section>
 <section class="wrap stack-lg" style="max-width:900px;padding-top:72px;padding-bottom:96px;gap:20px">
-<article class="pstep"><div class="num">01</div><div class="body"><h2>상담 문의</h2><p>전화나 문자로 공간 종류, 평수, 원하시는 시공 내용과 일정을 알려주세요.</p><div class="prep"><b>준비하실 것</b>현재 공간 사진, 대략적인 예산과 희망 일정</div></div></article>
-<article class="pstep"><div class="num">02</div><div class="body"><h2>무료 실측</h2><p>현장에 직접 방문해 치수를 재고 바닥, 벽, 설비 상태를 확인합니다. 실측 비용은 받지 않습니다.</p><div class="prep"><b>준비하실 것</b>방문 가능한 날짜, 관리사무소 공사 규정(아파트의 경우)</div></div></article>
-<article class="pstep"><div class="num">03</div><div class="body"><h2>디자인 · 견적</h2><p>3D 도면과 자재 리스트, 항목별 견적서를 함께 드립니다. 자재와 디자인을 보면서 조정할 수 있고, 견적은 무료입니다.</p><div class="prep"><b>준비하실 것</b>마음에 드는 참고 사진이 있다면 함께 보여주세요</div></div></article>
-<article class="pstep"><div class="num">04</div><div class="body"><h2>계약 · 시공</h2><p>계약 후 공정표에 맞춰 철거, 설비, 목공, 마감 순서로 시공합니다.</p><div class="prep"><b>준비하실 것</b>이웃 공사 동의서, 짐 보관 계획</div></div></article>
-<article class="pstep"><div class="num">05</div><div class="body"><h2>완공 · AS 5년</h2><p>최종 점검을 함께 하고 공간을 인도합니다. 완공 후 5년 동안 AS를 책임집니다.</p><div class="prep"><b>준비하실 것</b>최종 점검 일정</div></div></article>
-<div class="cta" style="margin-top:20px"><div><h2>1단계부터 시작해 보세요</h2><p>전화 한 통이면 상담 일정을 잡아드립니다.</p></div><a class="btn" href="tel:01092959356">010-9295-9356 상담 전화</a></div>
+<article class="pstep"><div class="num">01</div><div class="body"><h2>{{process.step1Title}}</h2><p>{{process.step1Desc}}</p><div class="prep"><b>준비하실 것</b>{{process.step1Prep}}</div></div></article>
+<article class="pstep"><div class="num">02</div><div class="body"><h2>{{process.step2Title}}</h2><p>{{process.step2Desc}}</p><div class="prep"><b>준비하실 것</b>{{process.step2Prep}}</div></div></article>
+<article class="pstep"><div class="num">03</div><div class="body"><h2>{{process.step3Title}}</h2><p>{{process.step3Desc}}</p><div class="prep"><b>준비하실 것</b>{{process.step3Prep}}</div></div></article>
+<article class="pstep"><div class="num">04</div><div class="body"><h2>{{process.step4Title}}</h2><p>{{process.step4Desc}}</p><div class="prep"><b>준비하실 것</b>{{process.step4Prep}}</div></div></article>
+<article class="pstep"><div class="num">05</div><div class="body"><h2>{{process.step5Title}}</h2><p>{{process.step5Desc}}</p><div class="prep"><b>준비하실 것</b>{{process.step5Prep}}</div></div></article>
+<div class="cta" style="margin-top:20px"><div><h2>{{process.ctaTitle}}</h2><p>{{process.ctaDesc}}</p></div><a class="btn" href="tel:{{tel:common.phone}}">{{common.phone}} 상담 전화</a></div>
 </section>
 </main>
 <footer class="site-footer"><div class="wrap">
-<div><b>디자인그룹HK</b><br>대표 박채연 (실내건축기능사) · 사업자등록번호 105-33-63517<br>인천광역시 부평구 안남로64번길 31, 1층 101호</div>
-<div>휴대폰 <a href="tel:01092959356">010-9295-9356</a><br>사무실 <a href="tel:0322309356">032-230-9356</a> · 팩스 0504-374-9356<br>이메일 <a href="mailto:pcy9136@gmail.com">pcy9136@gmail.com</a><br>상담 평일·토요일 09:00~21:00</div>
+<div><b>{{common.brand}}</b><br>{{common.ceo}} · 사업자등록번호 {{common.bizno}}<br>{{common.address}}</div>
+<div>휴대폰 <a href="tel:{{tel:common.phone}}">{{common.phone}}</a><br>사무실 <a href="tel:{{tel:common.office}}">{{common.office}}</a> · 팩스 {{common.fax}}<br>이메일 <a href="mailto:{{attr:common.email}}">{{common.email}}</a><br>상담 {{common.hours}}</div>
 </div></footer>
-<nav class="mbar" aria-label="빠른 연락"><a class="btn" href="tel:01092959356">전화 상담</a><a class="btn btn-dark" href="sms:01092959356">문자 문의</a></nav>
+<nav class="mbar" aria-label="빠른 연락"><a class="btn" href="tel:{{tel:common.phone}}">전화 상담</a><a class="btn btn-dark" href="sms:{{tel:common.phone}}">문자 문의</a></nav>
 </body>
 </html>

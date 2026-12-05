@@ -1,31 +1,18 @@
 # 디자인그룹HK 홈페이지
 
-Vercel에 바로 올릴 수 있는 정적 홈페이지 파일입니다. 별도 설치나 빌드가 필요 없습니다.
+## 글·사진 바꾸기 (코딩 없이)
+- 홈페이지 주소 뒤에 `/admin` 을 붙여 들어가요. 예: `https://○○.vercel.app/admin`
+- 비밀번호로 로그인 → 칸을 고치거나 사진을 올리고 **저장하기** → 1~2분 뒤 홈페이지에 반영돼요.
+- 시공 사례(사진·내용)는 Wix 포트폴리오에서 올려요. 관리자 페이지 위 "시공 사례 관리" 버튼.
+
+## 처음 한 번만 하는 설정 (Vercel → Settings → Environment Variables)
+- `ADMIN_PASSWORD` : 관리자 비밀번호
+- `GITHUB_TOKEN` : GitHub 토큰 (designgrouphk-site 저장소, Contents 읽기·쓰기 권한)
 
 ## 파일 구성
-
-| 파일 | 내용 |
-| --- | --- |
-| index.html | 메인 |
-| service.html | 시공 분야 |
-| process.html | 진행 과정 |
-| works.html | 시공 사례 목록 |
-| project.html | 시공 사례 상세 |
-| area.html | 활동 지역 |
-| styles.css | 공통 디자인 |
-| js/ | 시공 사례를 불러오는 코드 |
-
-## 시공 사례는 어디서 오나요
-
-시공 사례(사진, 제목, 설명, 분류)는 Wix 포트폴리오에 저장되어 있고, 페이지가 열릴 때 Wix에서 읽어옵니다.
-사례 추가와 수정은 Wix 관리 화면(포트폴리오)에서 하면 이 홈페이지에 바로 반영됩니다. Wix 무료 상태로도 동작합니다.
-
-- 연결 설정: `js/wix/config.js` (Wix 사이트의 공개 클라이언트 ID, 비밀번호 아님)
-- 나중에 다른 백엔드로 바꾸려면 `js/cards.js`, `js/home.js`, `js/works.js`, `js/project.js`가 받는 데이터 모양만 맞추면 됩니다.
-
-## 올리는 순서 (요약)
-
-1. GitHub 저장소를 만들고 이 폴더 안의 파일을 모두 올립니다.
-2. Vercel에서 그 저장소를 가져와(Import) 배포합니다. Framework Preset은 Other.
-3. 가비아에서 도메인을 사고, Vercel 프로젝트의 Domains에 도메인을 추가합니다.
-4. Vercel이 보여주는 DNS 값을 가비아 DNS 관리에 입력합니다.
+- `index.html` 등 페이지 파일: 홈페이지 틀. `{{...}}` 자리에 `content/site.json` 의 글이 들어가요.
+- `content/site.json`: 홈페이지의 모든 글과 사진 주소 (관리자 페이지가 저장하는 파일)
+- `build.mjs`: 배포할 때 틀 + 글을 합쳐 `dist/` 를 만들어요 (`vercel.json` 이 자동 실행)
+- `admin/`: 관리자 페이지, `api/` + `lib/`: 로그인·저장 기능 (Vercel 함수)
+- `images/uploads/`: 관리자 페이지에서 올린 사진
+- `js/`: 시공 사례(Wix 포트폴리오)·견적 신청 칸 동작

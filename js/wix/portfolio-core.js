@@ -49,6 +49,7 @@ export function toProject(raw, imgSrc, videoSrc) {
         description: raw.description ?? "",
         imageUrl: projectCover(raw, imgSrc, videoSrc),
         collectionIds: raw.collectionIds ?? [],
+        details: (raw.details ?? []).map(toDetailRow),
     };
 }
 /** A details row is a one-of: { label, text } or { label, link: { text, url, target } }. */

@@ -14,31 +14,41 @@
 </head>
 <body>
 <header class="site-header"><div class="wrap">
-<a class="logo" href="/index.html"><span class="logo-mark">HK</span><span class="logo-name"><b>디자인그룹HK</b><small>DESIGN GROUP HK · SINCE 2017</small></span></a>
+<a class="logo" href="/index.html">{{logo}}<span class="logo-name"><b>{{common.brand}}</b><small>{{common.brandSub}}</small></span></a>
 <nav class="nav" aria-label="주요 메뉴"><a href="/service.html">시공 분야</a><a href="/process.html">진행 과정</a><a href="/works.html" aria-current="page">시공 사례</a><a href="/area.html">활동 지역</a></nav>
-<a class="btn btn-sm" href="tel:01092959356">010-9295-9356</a>
+<a class="btn btn-sm" href="tel:{{tel:common.phone}}">{{common.phone}}</a>
 </div></header>
 <main>
 <section class="dark"><div id="project-head" class="wrap" style="padding-top:72px;padding-bottom:72px;display:flex;flex-direction:column;gap:16px">
 <span class="eyebrow">PORTFOLIO</span>
 <h1 class="h1-sub">시공 사례</h1>
 </div></section>
-<section class="wrap stack-lg" style="padding-top:48px;padding-bottom:96px">
+<section class="wrap stack-lg" style="padding-top:40px;padding-bottom:96px;gap:40px">
 <a class="more" href="/works.html">← 시공 사례 목록으로</a>
-<div id="project-details" class="grid-sm"></div>
-<div id="gallery" class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))"></div>
+<div id="case-top" class="case-top">
+<div id="project-details" class="case-facts"></div>
+<aside id="project-cost" class="cost-card" hidden data-note="{{attr:cases.costNote}}"></aside>
+</div>
+<section id="ba-section" class="stack-lg" style="gap:20px" hidden>
+<div class="head-row"><div class="stack"><span class="eyebrow">BEFORE · AFTER</span><h2 class="h2" style="font-size:30px">{{cases.baTitle}}</h2></div><p class="hint">{{cases.baHint}}</p></div>
+<div id="ba-list" class="ba-list"></div>
+</section>
+<section id="gallery-section" class="stack-lg" style="gap:20px" hidden>
+<div class="stack"><span class="eyebrow">PHOTOS</span><h2 class="h2" style="font-size:30px">{{cases.galleryTitle}}</h2></div>
+<div id="gallery" class="grid" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))"></div>
+</section>
 <p id="status" class="status">불러오는 중…</p>
 <div class="cta">
-<div><h2>이런 공간을 원하세요?</h2><p>전화로 편하게 상담해 주세요.</p></div>
-<a class="btn" href="tel:01092959356">010-9295-9356 상담 전화</a>
+<div><h2>{{cases.ctaTitle}}</h2><p>{{cases.ctaDesc}}</p></div>
+<div class="row"><a class="btn" href="/index.html#contact">무료 견적 신청</a><a class="btn btn-line" href="tel:{{tel:common.phone}}">{{common.phone}}</a></div>
 </div>
 </section>
 </main>
 <footer class="site-footer"><div class="wrap">
-<div><b>디자인그룹HK</b><br>대표 박채연 (실내건축기능사) · 사업자등록번호 105-33-63517<br>인천광역시 부평구 안남로64번길 31, 1층 101호</div>
-<div>휴대폰 <a href="tel:01092959356">010-9295-9356</a><br>사무실 <a href="tel:0322309356">032-230-9356</a> · 팩스 0504-374-9356<br>이메일 <a href="mailto:pcy9136@gmail.com">pcy9136@gmail.com</a><br>상담 평일·토요일 09:00~21:00</div>
+<div><b>{{common.brand}}</b><br>{{common.ceo}} · 사업자등록번호 {{common.bizno}}<br>{{common.address}}</div>
+<div>휴대폰 <a href="tel:{{tel:common.phone}}">{{common.phone}}</a><br>사무실 <a href="tel:{{tel:common.office}}">{{common.office}}</a> · 팩스 {{common.fax}}<br>이메일 <a href="mailto:{{attr:common.email}}">{{common.email}}</a><br>상담 {{common.hours}}</div>
 </div></footer>
-<nav class="mbar" aria-label="빠른 연락"><a class="btn" href="tel:01092959356">전화 상담</a><a class="btn btn-dark" href="sms:01092959356">문자 문의</a></nav>
+<nav class="mbar" aria-label="빠른 연락"><a class="btn" href="tel:{{tel:common.phone}}">전화 상담</a><a class="btn btn-dark" href="sms:{{tel:common.phone}}">문자 문의</a></nav>
 <script type="module" src="/js/project.js"></script>
 </body>
 </html>
