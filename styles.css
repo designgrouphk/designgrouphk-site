@@ -160,3 +160,4 @@ body{padding-bottom:72px}
 [hidden]{display:none!important}
 .ph-photo{border:0;background-color:#EEEADB;background-size:cover;background-position:center}
 .logo-img{height:44px;width:auto;max-width:180px;object-fit:contain;display:block}
+.dark .ph-photo{background-color:#31463A;background-size:cover;background-position:center;background-repeat:no-repeat}
